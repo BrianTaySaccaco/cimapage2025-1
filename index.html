@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semillero de investigación de máquinas de aprendizaje</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;600;700&display=swap" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+</head>
+<body class="bg-white text-[#121417]">
+
+  <!-- Header -->
+  <header class="flex items-center justify-between border-b border-[#f1f2f4] px-4 py-3 md:px-10 bg-white shadow-sm">
+    <div class="flex items-center gap-4">
+      <div class="size-6 md:size-8">
+        <img src="assets/img/cap.png" alt="ML Circle Logo" class="h-full w-full object-contain" />
+      </div>
+      <h2 class="text-lg md:text-xl font-bold tracking-tight">SIMA</h2>
+    </div>
+    <button id="menu-btn" class="md:hidden flex items-center px-3 py-2 hover:bg-[#d2e2f3] transition">
+      <svg class="fill-current h-6 w-6" viewBox="0 0 20 20"><path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z"/></svg>
+    </button>
+    <nav id="menu" class="hidden md:flex flex-1 justify-end gap-8 items-center">
+      <a class="text-sm font-medium hover:text-[#2563eb] transition" href="#">Inicio</a>
+      <a class="text-sm font-medium hover:text-[#2563eb] transition" href="#">Repositorio</a>
+      <a class="text-sm font-medium hover:text-[#2563eb] transition" href="#">Noticias</a>
+      <a class="text-sm font-medium hover:text-[#2563eb] transition" href="#">Historia</a>
+      <button class="rounded-xl h-10 px-4 bg-[--primary-light] text-[--text] font-bold hover:bg-[#bfdbfe] transition shadow-md">Contact us</button>
+    </nav>
+  </header>
+
+  <!-- SECCIÓN DE INFORMACIÓN: QUIÉNES SOMOS -->
+  <section class="w-full bg-[url('assets/img/fondo.png')] py-20 px-6 font-[Open Sans]">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="bg-white shadow-xl rounded-2xl p-10 transition hover:shadow-2xl border-t-4 border-[#80ffdb]">
+        <h2 class="text-4xl font-[Anton] font-bold text-[#121417] mb-6">¿Quiénes somos?</h2>
+        <p class="text-[#334155] text-lg leading-relaxed">
+          Somos un círculo académico de investigación que busca posicionarse como referente en el área de máquinas de aprendizaje. <br><br>
+          Nos enfocamos en la creación de soluciones factibles y útiles, buscando mejorar continuamente la calidad de los resultados a través de la experimentación, la investigación aplicada y el aprendizaje colaborativo. <br><br>
+        </p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- SECCIÓN DE NOTICIAS DESTACADAS (CARRUSEL) -->
+  <section class="w-full bg-[#fffafb] py-20 px-6 font-[Open Sans]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-[Anton] font-bold text-center text-[#121417] mb-12">
+        Noticias destacadas
+      </h2>
+
+      <div class="relative overflow-hidden">
+        <div id="carousel" class="flex transition-transform duration-700 ease-in-out">
+          
+          <!-- Noticia 1 -->
+          <div class="min-w-full flex-shrink-0 px-4">
+            <div class="bg-white border-t-4 border-[#80ffdb] shadow-xl rounded-2xl overflow-hidden transition hover:shadow-2xl">
+              <img src="assets/img/congreso.jpg" alt="Noticia 1" class="w-full h-[300px] object-cover">
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-[#121417] mb-2">Título de la Noticia 1</h3>
+                <p class="text-gray-700">Breve descripción de la primera noticia...</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Noticia 2 -->
+          <div class="min-w-full flex-shrink-0 px-4">
+            <div class="bg-white border-t-4 border-[#80ffdb] shadow-xl rounded-2xl overflow-hidden transition hover:shadow-2xl">
+              <img src="assets/img/congreso.jpg" alt="Noticia 2" class="w-full h-[300px] object-cover">
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-[#121417] mb-2">Título de la Noticia 2</h3>
+                <p class="text-gray-700">Breve descripción de la segunda noticia...</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Noticia 3 -->
+          <div class="min-w-full flex-shrink-0 px-4">
+            <div class="bg-white border-t-4 border-[#80ffdb] shadow-xl rounded-2xl overflow-hidden transition hover:shadow-2xl">
+              <img src="assets/img/congreso.jpg" alt="Noticia 3" class="w-full h-[300px] object-cover">
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-[#121417] mb-2">Título de la Noticia 3</h3>
+                <p class="text-gray-700">Breve descripción de la tercera noticia...</p>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+
+        <!-- Botones de navegación -->
+        <button id="prevBtn" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-black/50 text-white text-2xl w-10 h-10 flex items-center justify-center rounded-sm hover:bg-black/70 z-10 transition">
+          &#10094;
+        </button>
+        <button id="nextBtn" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black/50 text-white text-2xl w-10 h-10 flex items-center justify-center rounded-sm hover:bg-black/70 z-10 transition">
+          &#10095;
+        </button>
+      </div>
+    </div>
+  </section> 
+
+
+  <!-- SECCIÓN DE PREMIOS Y RECONOCIMIENTOS -->
+  <section class="relative w-full bg-[url('assets/img/congreso.jpg')] bg-cover bg-center py-20 px-6 font-[Open Sans]">
+    <!-- Capa oscura sobre la imagen -->
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <!-- Contenido sobre la capa -->
+    <div class="relative max-w-6xl mx-auto text-white z-10">
+      <h2 class="text-4xl font-[Anton] font-bold text-center mb-12">
+        Premios & Reconocimientos
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- Premio 2024: Enfermedades en Tomates -->
+        <div class="bg-white/10 backdrop-blur-md rounded-2xl shadow-lg p-6 text-center border-t-4 border-[#80ffdb] transition-transform hover:scale-105 duration-300">
+          <div class="text-green-400 text-5xl mb-4">🌱</div>
+          <h3 class="text-xl font-semibold mb-2 text-white">Subvención UNALM 2024</h3>
+          <p class="text-sm leading-relaxed text-white/90">
+            Proyecto: <strong>“Detección precisa de enfermedades en tomates: un enfoque basado en aprendizaje profundo”</strong>.<br>
+            Agradecimientos a los profesores <strong>Celso Gonzáles</strong> y <strong>Frida Coquira</strong>.<br>
+            Equipo: Sebastián Medrano, Jairo Rojas, Jhordy Castro, Matthius Palacios, Arthur Quispe.
+          </p>
+        </div>
+
+        <!-- Premio 2024: Expansión Urbana -->
+        <div class="bg-white/10 backdrop-blur-md rounded-2xl shadow-lg p-6 text-center border-t-4 border-[#80ffdb] transition-transform hover:scale-105 duration-300">
+          <div class="text-blue-400 text-5xl mb-4">🌇</div>
+          <h3 class="text-xl font-semibold mb-2 text-white">Subvención UNALM 2024</h3>
+          <p class="text-sm leading-relaxed text-white/90">
+            Proyecto: <strong>“Análisis multitemporal de la expansión urbana en Lima Metropolitana mediante la fusión de imágenes ópticas y radar (SAR)”</strong>.<br>
+            Agradecimiento al profesor <strong>Felipe De Mendiburu</strong>.<br>
+            Equipo: Julia Liyen, Luis Charun, Luis Salsavilca, André Juárez.
+          </p>
+        </div>
+
+        <!-- Premio 2023: Petróleo e Imágenes SAR -->
+        <div class="bg-white/10 backdrop-blur-md rounded-2xl shadow-lg p-6 text-center border-t-4 border-[#80ffdb] transition-transform hover:scale-105 duration-300">
+          <div class="text-yellow-300 text-5xl mb-4">🛢️</div>
+          <h3 class="text-xl font-semibold mb-2 text-white">Subvención UNALM 2023</h3>
+          <p class="text-sm leading-relaxed text-white/90">
+            Proyecto: <strong>“Análisis comparativo de modelos de predicción de petróleo basados en imágenes SAR: Estudio de caso en la costa peruana”</strong>.<br>
+            Equipo: André Juárez, Xiomara Ramos, Elian Cuéllar, Jhordy Castro.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Footer -->
+  <footer class="flex justify-center">
+    <div class="flex max-w-[960px] flex-1 flex-col">
+      <footer class="flex flex-col gap-6 px-5 py-10 text-center @container">
+        <div class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+          <a class="text-[#677583] text-base font-normal leading-normal min-w-40" href="#">Privacy Policy</a>
+          <a class="text-[#677583] text-base font-normal leading-normal min-w-40" href="#">Lorem Ipsum</a>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="#">
+            <div class="text-[#677583]" data-icon="TwitterLogo" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"
+                ></path>
+              </svg>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/company/circulo-investigacion-maquinas-aprendizaje/">
+            <div class="text-[#677583]" data-icon="LinkedinLogo" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"
+                ></path>
+              </svg>
+            </div>
+          </a>
+          <a href="#">
+            <div class="text-[#677583]" data-icon="GithubLogo" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"
+                ></path>
+              </svg>
+            </div>
+          </a>
+        </div>
+        <p class="text-[#677583] text-base font-normal leading-normal">© 2025 SIMA all rights reserved.</p>
+      </footer>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>
