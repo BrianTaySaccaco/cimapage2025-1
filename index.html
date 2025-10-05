@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Testimonios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-[#e6f6fe] font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-sm border-b border-[#c8ffe0] px-4 py-3 md:px-10">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <img src="images/cap.png" alt="Logo" class="h-8 w-8 object-contain" />
+        <h2 class="text-lg md:text-xl font-bold tracking-tight">SIMA</h2>
+      </div>
+
+      <!-- Botón hamburguesa -->
+      <button id="menu-toggle" class="md:hidden text-black text-2xl focus:outline-none">
+        ☰
+      </button>
+
+      <!-- Menú principal -->
+      <nav id="nav-links" class="hidden md:flex gap-8 items-center">
+        <a href="#" class="text-sm font-medium hover:text-[#2563eb] transition">Inicio</a>
+        <a href="#" class="text-sm font-medium hover:text-[#2563eb] transition">Repositorio</a>
+        <a href="#" class="text-sm font-medium hover:text-[#2563eb] transition">Noticias</a>
+        <a href="#" class="text-sm font-medium hover:text-[#2563eb] transition">Historia</a>
+        <button class="rounded-xl h-10 px-4 bg-[#c2ffe9] text-black font-bold hover:bg-[#b0f5d8] transition shadow-md">
+          Contacto
+        </button>
+      </nav>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="md:hidden hidden flex-col gap-4 mt-3">
+      <a href="#" class="block text-sm font-medium hover:text-[#2563eb]">Inicio</a>
+      <a href="#" class="block text-sm font-medium hover:text-[#2563eb]">Repositorio</a>
+      <a href="#" class="block text-sm font-medium hover:text-[#2563eb]">Noticias</a>
+      <a href="#" class="block text-sm font-medium hover:text-[#2563eb]">Historia</a>
+      <button class="mt-2 w-full rounded-xl h-10 px-4 bg-[#c2ffe9] text-black font-bold hover:bg-[#b0f5d8] transition shadow-md">
+        Contacto
+      </button>
+    </div>
+  </header>
+
+  <!-- Nuestra Historia -->
+    <div class="px-4 md:px-40 py-5 flex justify-center">
+      <div class="flex flex-col md:flex-row max-w-[960px] gap-8 items-center">
+      <!-- Texto -->
+        <div class="flex min-w-72 flex-col gap-3 text-black">
+          <p class="text-[#111418] text-[28px] md:text-[32px] font-bold leading-tight">     Nuestra Historia</p>
+          <p class="text-sm font-normal leading-normal text-justify">
+          El Círculo de Investigación CIMA (Círculo de Investigación en Modelos y Algoritmos) nació en el año 2021 dentro de la Universidad Nacional Agraria La Molina (UNALM), con el propósito de fomentar el desarrollo académico y científico de los estudiantes de la carrera de Estadística Informática. Fue creado por un grupo de docentes y alumnos con interés en aplicar los conocimientos estadísticos y computacionales a la resolución de problemas reales mediante el uso de modelos predictivos, análisis de datos y herramientas de inteligencia artificial. Desde sus inicios, el CIMA se consolidó como un espacio colaborativo donde los estudiantes podían fortalecer sus habilidades técnicas, participar en proyectos interdisciplinarios, asistir a seminarios y presentar sus investigaciones en eventos académicos. A lo largo de los años, el círculo ha sido una plataforma clave para motivar a los alumnos a explorar nuevas áreas del conocimiento, impulsar la investigación aplicada y formar una comunidad de futuros profesionales comprometidos con la innovación y el análisis de datos.
+         </p>
+        </div>
+
+      <!-- Imagen -->
+        <div class="flex-shrink-0">
+          <img src="images/congreso.png" alt="Historia CIMA" class="w-full md:w-[380px] h-auto rounded-lg shadow-md" />
+        </div>
+      </div>
+    </div>
+
+  <!-- Testimonios -->
+  <div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+    <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+      <div class="flex flex-wrap justify-between gap-3 p-4">
+        <div class="flex min-w-72 flex-col gap-3 text-black">
+          <p class="text-[#111418] text-[28px] md:text-[32px] font-bold leading-tight">Testimonios</p>
+          <p class="text-sm font-normal leading-normal text-justify">
+            En esta sección encontrarás los testimonios de profesores y alumnos que formaron parte del Círculo de Investigación CIMA, compartiendo sus experiencias, aprendizajes y el impacto que tuvo en su formación académica y personal.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrusel -->
+  <section class="flex flex-col items-center justify-center px-4 py-10">
+    <div class="w-full max-w-4xl bg-white rounded-xl p-8 border border-lime-400 shadow-md relative overflow-hidden">
+      <div id="carousel-inner" class="flex transition-transform duration-700 ease-in-out">
+        <!-- Testimonios se cargan con JS -->
+      </div>
+      <div class="flex justify-center items-center mt-6 gap-4">
+        <button onclick="prevTestimonial()" class="text-orange-500 hover:text-orange-700 text-2xl">❮</button>
+        <div class="flex gap-2" id="dots"></div>
+        <button onclick="nextTestimonial()" class="text-orange-500 hover:text-orange-700 text-2xl">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Documentación -->
+  <div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+    <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+      <div class="flex flex-wrap justify-between gap-3 p-4">
+        <div class="flex min-w-72 flex-col gap-3">
+          <p class="text-[#111418] text-[28px] md:text-[32px] font-bold leading-tight">Documentación</p>
+          <p class="text-sm font-normal leading-normal text-justify">
+            En esta sección de documentación encontrarás una recopilación de los trabajos desarrollados por los miembros del Círculo de Investigación CIMA.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Investigaciones -->
+  <section class="investigaciones px-4 md:px-40">
+    <h2 class="titulo-seccion text-2xl font-bold mb-4 text-[#065f46]">Estudios finalizados</h2>
+    <div id="lista-investigaciones" class="contenedor-investigaciones flex flex-col gap-4"></div>
+  </section>
+
+  <section class="investigaciones px-4 md:px-40 mt-10">
+    <h2 class="titulo-seccion text-2xl font-bold mb-4 text-[#065f46]">Investigaciones en desarrollo</h2>
+    <div id="contenedor-desarrollo" class="contenedor-investigaciones flex flex-col gap-4"></div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="investigaciones.js"></script>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
